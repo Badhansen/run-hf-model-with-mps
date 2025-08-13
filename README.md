@@ -120,7 +120,6 @@ The project automatically detects and uses MPS acceleration when available. If y
 
 ## Troubleshooting
 
--   **"Could not find the `uv` binary"**: This project uses standard pip/virtualenv, not uv
 -   **MPS errors**: The script will automatically fall back to CPU if MPS fails
 -   **Memory issues**: The model uses float16 precision to reduce memory usage
 -   **Token errors**: Ensure your HF_TOKEN is correctly set in the `.env` file
